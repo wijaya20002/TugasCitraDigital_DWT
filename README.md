@@ -1,15 +1,5 @@
 # 🖼️ Analisis Tekstur Citra Menggunakan DWT (Haar)
 
-\<p align="center">
-&#x20; \<img src="images.jpg" width="250">
-\</p>
-
-\<p align="center">
-&#x20; \<b>Pengolahan Citra Digital | Discrete Wavelet Transform | Texture Analysis\</b>
-\</p>
-
----
-
 ## 📌 Deskripsi Proyek
 
 Proyek ini merupakan implementasi analisis tekstur citra digital menggunakan metode **Discrete Wavelet Transform (DWT) dengan Haar Wavelet**.
